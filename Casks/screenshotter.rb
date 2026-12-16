@@ -1,6 +1,6 @@
 cask "screenshotter" do
-  version "1.0.1"
-  sha256 "b1accb027004979d93b8e362c7c48c10315807577cb88a58a0ce2df82d04c1a2"
+  version "1.0.2"
+  sha256 "77220a8a8b69f8576522c648c732ca724ff942f0a89ef11c95d8279a4a7f751f"
 
   url "https://github.com/teamsnaptiva/screenshotter/releases/download/v#{version}/Screenshotter-#{version}.dmg"
   name "Screenshotter"
